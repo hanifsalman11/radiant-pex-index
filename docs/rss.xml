@@ -7,6 +7,12 @@
     <atom:link href="https://hanifsalman11.github.io/radiant-pex-index/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>Taco Circulator Pump Parts PEX Loop, Manifold & Pump GPM Calculator (2026)</title>
+      <link>https://hanifsalman11.github.io/radiant-pex-index/taco-circulator-pump-parts-pex-loop-manifold-calculator.html</link>
+      <guid>https://hanifsalman11.github.io/radiant-pex-index/taco-circulator-pump-parts-pex-loop-manifold-calculator.html</guid>
+      <description>Calculate exact radiant PEX tubing length (1,080 linear ft), manifold circuits (4 loops @ 270 ft ea), heat load (30,000 BTU/hr), and circulator pump (4.0 GPM @ 13.8 ft head) for Taco Circulator Pump Parts.</description>
+    </item>
+    <item>
       <title>Radiant Floor Flow Rate PEX Loop, Manifold & Pump GPM Calculator (2026)</title>
       <link>https://hanifsalman11.github.io/radiant-pex-index/radiant-floor-flow-rate-pex-loop-manifold-calculator.html</link>
       <guid>https://hanifsalman11.github.io/radiant-pex-index/radiant-floor-flow-rate-pex-loop-manifold-calculator.html</guid>
@@ -179,12 +185,6 @@
       <link>https://hanifsalman11.github.io/radiant-pex-index/how-do-i-turn-off-my-schluter-ditra-heat-pex-loop-manifold-calculator.html</link>
       <guid>https://hanifsalman11.github.io/radiant-pex-index/how-do-i-turn-off-my-schluter-ditra-heat-pex-loop-manifold-calculator.html</guid>
       <description>Calculate exact radiant PEX tubing length (1,080 linear ft), manifold circuits (4 loops @ 270 ft ea), heat load (30,000 BTU/hr), and circulator pump (4.0 GPM @ 13.8 ft head) for How Do I Turn Off My Schluter Ditra Heat.</description>
-    </item>
-    <item>
-      <title>What Is Ditra Heat PEX Loop, Manifold & Pump GPM Calculator (2026)</title>
-      <link>https://hanifsalman11.github.io/radiant-pex-index/what-is-ditra-heat-pex-loop-manifold-calculator.html</link>
-      <guid>https://hanifsalman11.github.io/radiant-pex-index/what-is-ditra-heat-pex-loop-manifold-calculator.html</guid>
-      <description>Calculate exact radiant PEX tubing length (1,080 linear ft), manifold circuits (4 loops @ 270 ft ea), heat load (30,000 BTU/hr), and circulator pump (4.0 GPM @ 13.8 ft head) for What Is Ditra Heat.</description>
     </item>
   </channel>
 </rss>
